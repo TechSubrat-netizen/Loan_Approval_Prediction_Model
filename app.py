@@ -33,9 +33,6 @@ feature_columns = [
     'Credit_History', 'Property_Area'
 ]
 
-# Create input form
-st.sidebar.header("📋 Loan Application Details")
-
 # Create columns for better layout
 col1, col2 = st.columns(2)
 
