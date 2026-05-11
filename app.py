@@ -74,7 +74,7 @@ with col1:
     
     property_area = st.selectbox(
         "Property Area",
-        options=["Rural", "Semiurban", "Urban"],
+        options=["Rural", "Urban"],
         help="Area of the property"
     )
 
